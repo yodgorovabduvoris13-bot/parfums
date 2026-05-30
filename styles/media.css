@@ -1,0 +1,119 @@
+@media (max-width: 1400px) {}
+
+@media (max-width: 1200px) {}
+
+@media (max-width: 992px) {
+    .parfum__one {
+flex-direction: column-reverse;  
+  
+    }
+    .parfum__one_desc {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    .parfum__one_text {
+        margin-right: 0;
+        margin-bottom: 50px;
+    }
+.parfum__one_title {
+    margin-right: 0;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.collection__title {
+    margin-bottom: 50px;
+}
+
+.parfum__two_desc {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.parfum__two {
+    flex-direction: column-reverse;
+    
+}
+
+.parfum__two_text {
+    margin-right: 0;
+    margin-bottom: 50px;
+}
+
+.parfum__two_title {
+    margin-right: 0;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.list {
+    gap:100px
+}
+}
+
+
+@media (max-width: 768px) {
+    .content__title {
+text-align: center;
+font-size: 78px;
+    }
+
+    .nav {
+        display: flex;
+        flex-direction: column;
+        
+    }
+
+    .list {
+        gap: 50px;
+        display: flex;
+        align-items: center;
+    }
+
+.nav2 {
+    display: flex;
+        flex-direction: column;
+        
+} 
+
+.list {
+    gap: 50px;
+        
+} 
+
+
+}
+
+@media (max-width: 576px) {
+  .content__title {
+    font-size: 50px;
+  }
+
+  .content__btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 140px;
+    height: 60px;
+  }
+
+.content {
+    height: 660px;
+}
+}
+
+@media (max-width: 390px) {
+    .list {
+        gap: 27px;
+    }
+
+    .list2 {
+        gap: 27px;
+    }
+
+    .parfum__text {
+        padding: 0 15px;
+    }
+}
